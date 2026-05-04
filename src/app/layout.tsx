@@ -33,7 +33,7 @@ export default function RootLayout({
         <meta name="msapplication-TileImage" content="/assets/img/favicons/mstile-150x150.png" />
         <meta name="theme-color" content="#ffffff" />
       </head>
-      <body>
+      <body suppressHydrationWarning>
         <main id="top">
           <ThemeInitializer />
           {children}
