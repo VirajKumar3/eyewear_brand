@@ -1,0 +1,201 @@
+{"timestamp":"00:29:17.949","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:17.988","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection:\" Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:17.992","source":"Server","level":"ERROR","message":"⨯ \"unhandledRejection: \" Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:18.310","source":"Server","level":"ERROR","message":"⨯ PageNotFoundError: Cannot find module for page: route not found /_not-found/page"}
+{"timestamp":"00:29:18.999","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.000","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.067","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.067","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.067","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.067","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.068","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.068","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.068","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.068","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.068","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.069","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.069","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.069","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.069","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.069","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.069","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.070","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.083","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.083","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.088","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.088","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.094","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.095","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.095","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.095","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.097","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.098","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.100","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.100","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.100","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.100","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.100","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.100","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.100","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.101","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.101","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.101","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.108","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.110","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.111","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.112","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.112","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.113","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.115","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.115","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.116","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.116","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.118","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.119","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.119","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.119","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.121","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.121","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.122","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.122","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.122","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.122","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.122","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.122","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.122","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.123","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.123","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.123","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.124","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.124","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.124","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.125","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.125","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.125","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.125","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.125","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.126","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.126","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.126","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.126","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.126","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.127","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.127","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.128","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.128","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.128","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.128","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.128","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.129","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.129","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.129","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.129","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.131","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.132","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.133","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.133","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.134","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.134","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.134","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.134","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.134","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.134","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.134","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.134","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.135","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.135","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.136","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.136","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.137","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.137","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.137","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.137","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.137","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.137","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.137","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.137","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.137","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.138","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.138","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.138","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.138","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.138","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.138","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.138","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.138","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.138","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.139","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.139","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.139","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.139","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.150","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.151","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.151","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.152","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.152","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.152","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.153","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.153","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.153","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.153","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.157","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.158","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.158","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.158","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.159","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.159","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.159","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.159","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.159","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.159","source":"Browser","level":"ERROR","message":"uncaughtError: Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.159","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.160","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.160","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.160","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.161","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.161","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.161","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.161","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.161","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.161","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.161","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.161","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.161","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.161","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.161","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.162","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.162","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.162","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.162","source":"Server","level":"ERROR","message":"[browser] \"Uncaught Error: Internal Next.js error: Router action dispatched before initialization.\""}
+{"timestamp":"00:29:19.162","source":"Browser","level":"ERROR","message":"Uncaught Error: Internal Next.js error: Router action dispatched before initialization."}
+{"timestamp":"00:29:19.202","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.219","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.302","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.310","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.357","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.368","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.384","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.388","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.405","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.411","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.433","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.436","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.445","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.471","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.521","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:19.531","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:29:20.603","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, open '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/.next/dev/routes-manifest.json'"}
+{"timestamp":"00:29:20.622","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:30:45.217","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}
+{"timestamp":"00:30:45.226","source":"Server","level":"ERROR","message":"Error: ENOENT: no such file or directory, scandir '/Users/virajkumar/Downloads/majestic-v1.0.1/optix-next/src/app'"}

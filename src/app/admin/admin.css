@@ -1,0 +1,10 @@
+.form-optix { background-color: #f8f9fa; border: 1px solid #e9ecef; border-radius: 8px; padding: 10px 15px; }
+.form-optix:focus { background-color: #fff; box-shadow: 0 0 0 0.25rem rgba(0,0,0,.05); border-color: #000; }
+.admin-nav .nav-link { color: #6c757d; font-weight: 600; border-radius: 50px; padding: 10px 25px; transition: 0.3s; background: none; border: none; }
+.admin-nav .nav-link:hover { background-color: #e9ecef; color: #000; }
+.admin-nav .nav-link.active { background-color: #000; color: #fff !important; }
+.admin-view { animation: fadeIn 0.4s ease-out; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(5px); } to { opacity: 1; transform: translateY(0); } }
+.border-dashed { border-style: dashed !important; border-width: 2px !important; }
+.preview-thumb { width: 100px; height: 100px; object-fit: cover; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.1); }
+.table thead th { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 1px; color: #6c757d; }

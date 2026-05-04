@@ -1,0 +1,5 @@
+/* Reset some default Next.js styles that might interfere */
+body {
+  margin: 0;
+  padding: 0;
+}
